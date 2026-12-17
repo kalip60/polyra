@@ -6,6 +6,7 @@ This first iteration has no backend: everything is stored in your browser's `loc
 
 ## Features
 
+- **Teams** — create teams (e.g. Barack, Citrom); each gets its own board, backlog view and sprint reports, or view all teams together with swimlanes
 - **Backlog** — plan sprints, drag issues between sprints and the backlog, reorder, quick-create inline
 - **Board** — Kanban board for the active sprint with drag & drop between columns
 - **Sprints** — start/complete sprints (open issues roll over), burndown and velocity charts
